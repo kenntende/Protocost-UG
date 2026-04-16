@@ -1,0 +1,4 @@
+# Install from repo root: pip install -r requirements-dev.txt
+-e ./packages/protocost-shared
+-e ./services/catalog-api
+-e ./services/ingestion-worker
